@@ -34,7 +34,7 @@ private void OnTreeView_ItemContextMenuOpening(object sender, ItemContextMenuOpe
 
 ![SContext Menu based on node level](ContextMenu.png)
 
-KB article - [How to open different ContextMenu for different levels of Nodes in WPF TreeView?](https://www.syncfusion.com/kb/12579/how-to-open-different-contextmenu-for-different-levels-of-nodes-in-wpf-treeview-sftreeview)
+Take a moment to peruse the [WPF TreeView - ContextMenu](https://help.syncfusion.com/wpf/treeview/contextmenu) documentation, where you can find about contextMenu, with code examples.
 
 ## Requirements to run the demo
 
